@@ -2,7 +2,7 @@
 // 数据来源：https://raw.githubusercontent.com/mayaxcn/china-ip-list/master/chnroute.txt
 // 当前项目：https://github.com/wapython/china-ip-list
 // 原始项目：https://github.com/mayaxcn/china-ip-list
-// 更新时间：2026-12-17T16:14:56.039280
+// 更新时间：2026-12-17T20:54:48.351454
 
 const directIPs = [
     "1.0.1.0/24",
@@ -2522,7 +2522,6 @@ const directIPs = [
     "103.205.136.0/22",
     "103.205.158.64/26",
     "103.205.158.128/25",
-    "103.205.162.0/24",
     "103.205.188.0/22",
     "103.205.192.0/21",
     "103.205.200.0/22",
